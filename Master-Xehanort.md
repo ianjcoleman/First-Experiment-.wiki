@@ -19,3 +19,13 @@ Terra Xehanort's Heartless. Freed from the bounds of both his body and linear ti
 | Terra-Xehanort | Human | Magic, extremely ferocious hand to hand combat |
 
 # Biography 
+
+# Boss Fights
+
+<div align="right">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:50%;">
+      </a>
+</div>
+
+
