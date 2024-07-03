@@ -1,5 +1,4 @@
- #Table of Contents
-
+# Table of Contents 
 1. [Ian Coleman](#Ian-Coleman)
 2. [Robin Schwartz](#Robin-Schwartz)
 
