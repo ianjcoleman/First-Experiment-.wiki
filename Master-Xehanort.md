@@ -10,4 +10,12 @@ Master Xehanort's heart infused into the vessel of Terra to defy the limitations
 ### Ansem- Seeker of Darkness
 Terra Xehanort's Heartless. Freed from the bounds of both his body and linear time,  
 
+# Incarnations and abilities 
+
+| Name | Type of Being | Abilities |
+--- | --- | --- |
+| Master Xehanort | Human  | Magic, hand to hand combat |
+| Young Xehanort | Human | Time manipulation, hand to hand combat |
+| Terra-Xehanort | Human | Magic, extremely ferocious hand to hand combat |
+
 # Biography 
